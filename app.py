@@ -218,3 +218,28 @@ if st.button("🚀 3자 토론 시작하기", type="primary", use_container_widt
 
     st.subheader("🎯 최종 결론 및 실행안")
     st.markdown(step3_text)
+    # --- 💾 결과 다운로드 버튼 (추가 토큰 소모 없음) ---
+    report_text = f"""# AI 3자 토론 결과 보고서
+
+## 질문
+{user_query}
+
+---
+## 1단계: Perplexity 최신 리서치
+{step1_text}
+
+---
+## 2단계: Gemini 3각 토론 (낙관 · 비관 · 리스크)
+{step2_text}
+
+---
+## 3단계: 최종 결론 및 실행안
+{step3_text}
+"""
+    st.download_button(
+        label="💾 전체 토론 결과 다운로드 (.txt)",
+        data=report_text,
+        file_name="AI_3자토론_결과.txt",
+        mime="text/plain",
+        use_container_width=True
+    )
