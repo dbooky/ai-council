@@ -38,7 +38,8 @@ with st.sidebar:
     st.subheader("🧠 모델 & 비용 조절")
     gemini_model = st.selectbox(
         "Gemini 모델 (2·3단계)",
-        ["gemini-2.5-flash", "gemini-2.5-pro", "gemini-2.5-flash-lite"],
+        ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.5-pro"],
+
         index=0,
         help="Flash: 빠름/추천 | Pro: 정밀 분석 | Flash-Lite: 초고속"
     )
